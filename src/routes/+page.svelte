@@ -1,10 +1,15 @@
 <script lang="ts">
-	import { Alarm } from '$lib/alarm';
-	import Dial from '$lib/Dial.svelte';
-	import { RIM_SEGMENTS } from '$lib/dial-geometry';
-	import { formatApproximate, formatDuration, formatTimeWithDay } from '$lib/format';
-	import { isTypingTarget } from '$lib/keyboard';
-	import { MAX_LENGTH_MINUTES, PRESET_MINUTES, parseLengthMinutes, timer } from '$lib/timer.svelte';
+	import { Alarm } from '#lib/alarm.ts';
+	import Dial from '#lib/Dial.svelte';
+	import { RIM_SEGMENTS } from '#lib/dial-geometry.ts';
+	import { formatApproximate, formatDuration, formatTimeWithDay } from '#lib/format.ts';
+	import { isTypingTarget } from '#lib/keyboard.ts';
+	import {
+		MAX_LENGTH_MINUTES,
+		PRESET_MINUTES,
+		parseLengthMinutes,
+		timer
+	} from '#lib/timer.svelte.ts';
 
 	const HOUR_MS = 3_600_000;
 

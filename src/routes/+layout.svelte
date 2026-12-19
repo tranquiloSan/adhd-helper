@@ -1,17 +1,17 @@
 <script lang="ts">
 	import './layout.css';
-	import favicon from '$lib/assets/favicon.svg';
+	import favicon from '#lib/assets/favicon.svg';
 	import { page } from '$app/state';
 	import { resolve } from '$app/paths';
-	import { browser } from '$app/environment';
-	import { Alarm } from '$lib/alarm';
-	import { day } from '$lib/day.svelte';
-	import { elapsed } from '$lib/elapsed.svelte';
-	import { formatDuration } from '$lib/format';
-	import { isTypingTarget } from '$lib/keyboard';
-	import { notes } from '$lib/notes.svelte';
-	import NotesOverlay from '$lib/NotesOverlay.svelte';
-	import { timer } from '$lib/timer.svelte';
+	import { browser } from '$app/env';
+	import { Alarm } from '#lib/alarm.ts';
+	import { day } from '#lib/day.svelte.ts';
+	import { elapsed } from '#lib/elapsed.svelte.ts';
+	import { formatDuration } from '#lib/format.ts';
+	import { isTypingTarget } from '#lib/keyboard.ts';
+	import { notes } from '#lib/notes.svelte.ts';
+	import NotesOverlay from '#lib/NotesOverlay.svelte';
+	import { timer } from '#lib/timer.svelte.ts';
 	import {
 		loadDay,
 		loadElapsed,
@@ -21,7 +21,7 @@
 		saveElapsed,
 		saveNotes,
 		saveSnapshot
-	} from '$lib/persistence';
+	} from '#lib/persistence.ts';
 
 	let { children } = $props();
 

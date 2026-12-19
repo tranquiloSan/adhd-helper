@@ -1,7 +1,7 @@
 <script lang="ts">
-	import DumpEditor from '$lib/DumpEditor.svelte';
-	import { formatAge } from '$lib/format';
-	import { notes } from '$lib/notes.svelte';
+	import DumpEditor from '#lib/DumpEditor.svelte';
+	import { formatAge } from '#lib/format.ts';
+	import { notes } from '#lib/notes.svelte.ts';
 
 	type Props = { onclose: () => void };
 	let { onclose }: Props = $props();
