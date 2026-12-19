@@ -1,8 +1,8 @@
 <script lang="ts">
-	import DumpEditor from '$lib/DumpEditor.svelte';
-	import { formatAge } from '$lib/format';
-	import { TOKEN_CLASSES, highlight } from '$lib/markdown-highlight';
-	import { notes } from '$lib/notes.svelte';
+	import DumpEditor from '#lib/DumpEditor.svelte';
+	import { formatAge } from '#lib/format.ts';
+	import { TOKEN_CLASSES, highlight } from '#lib/markdown-highlight.ts';
+	import { notes } from '#lib/notes.svelte.ts';
 
 	/**
 	 * A note as the box would colour it, run through the same tokeniser and

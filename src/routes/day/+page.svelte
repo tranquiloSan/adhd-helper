@@ -1,22 +1,22 @@
 <script lang="ts">
-	import { browser } from '$app/environment';
-	import { Alarm } from '$lib/alarm';
-	import DayTimeline from '$lib/DayTimeline.svelte';
-	import { day, hourMarks, resolveEndTime, resolveStartTime } from '$lib/day.svelte';
+	import { browser } from '$app/env';
+	import { Alarm } from '#lib/alarm.ts';
+	import DayTimeline from '#lib/DayTimeline.svelte';
+	import { day, hourMarks, resolveEndTime, resolveStartTime } from '#lib/day.svelte.ts';
 	import {
 		formatApproximate,
 		formatCompact,
 		formatDuration,
 		formatTimeOfDay,
 		formatTimeWithDay
-	} from '$lib/format';
-	import { loadEndTime, saveEndTime } from '$lib/persistence';
+	} from '#lib/format.ts';
+	import { loadEndTime, saveEndTime } from '#lib/persistence.ts';
 	import {
 		DRAG_SPAN_MS,
 		fractionForTime,
 		nudgeTime,
 		timeForFraction
-	} from '$lib/timeline-geometry';
+	} from '#lib/timeline-geometry.ts';
 
 	let endTime = $state('17:00');
 	let problem = $state('');

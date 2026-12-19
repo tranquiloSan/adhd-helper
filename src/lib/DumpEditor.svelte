@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { TOKEN_CLASSES, highlight, linkUrlAt, openableUrl } from '$lib/markdown-highlight';
-	import { notes } from '$lib/notes.svelte';
+	import { TOKEN_CLASSES, highlight, linkUrlAt, openableUrl } from '#lib/markdown-highlight.ts';
+	import { notes } from '#lib/notes.svelte.ts';
 
 	type Props = {
 		/** Focus as soon as it appears. The overlay wants this; the page does not. */

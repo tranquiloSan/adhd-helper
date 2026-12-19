@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { elapsed } from '$lib/elapsed.svelte';
-	import { formatDuration, formatTimeOfDay, formatTimeWithDay } from '$lib/format';
+	import { elapsed } from '#lib/elapsed.svelte.ts';
+	import { formatDuration, formatTimeOfDay, formatTimeWithDay } from '#lib/format.ts';
 
 	type Props = { onclose: () => void };
 	let { onclose }: Props = $props();

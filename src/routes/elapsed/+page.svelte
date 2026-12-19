@@ -1,12 +1,12 @@
 <script lang="ts">
-	import { browser } from '$app/environment';
-	import AccountOverlay from '$lib/AccountOverlay.svelte';
-	import Dial from '$lib/Dial.svelte';
-	import { FACE_MINUTES, RIM_SEGMENTS } from '$lib/dial-geometry';
-	import { DEFAULT_THRESHOLD_MINUTES, elapsed } from '$lib/elapsed.svelte';
-	import { formatApproximate, formatDuration, formatTimeWithDay } from '$lib/format';
-	import { loadThresholdMinutes, saveThresholdMinutes } from '$lib/persistence';
-	import { parseLengthMinutes } from '$lib/timer.svelte';
+	import { browser } from '$app/env';
+	import AccountOverlay from '#lib/AccountOverlay.svelte';
+	import Dial from '#lib/Dial.svelte';
+	import { FACE_MINUTES, RIM_SEGMENTS } from '#lib/dial-geometry.ts';
+	import { DEFAULT_THRESHOLD_MINUTES, elapsed } from '#lib/elapsed.svelte.ts';
+	import { formatApproximate, formatDuration, formatTimeWithDay } from '#lib/format.ts';
+	import { loadThresholdMinutes, saveThresholdMinutes } from '#lib/persistence.ts';
+	import { parseLengthMinutes } from '#lib/timer.svelte.ts';
 
 	let accountOpen = $state(false);
 

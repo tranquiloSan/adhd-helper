@@ -10,7 +10,7 @@
 		polarPoint,
 		rimSegmentPath,
 		wedgePath
-	} from '$lib/dial-geometry';
+	} from '#lib/dial-geometry.ts';
 
 	type Props = {
 		/** How much of the face to fill, 0 to 1. The countdown drains it; the
